@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:cdn.discordapp.com)",
+      "Read(//c/laragon/www/wordpress/**)",
+      "Bash(wp post:*)",
+      "Read(//c/laragon/bin/php/**)",
+      "Read(//c/laragon/bin/**)",
+      "Bash(php -r \"echo PHP_VERSION;\")",
+      "Bash(ls \"C:/laragon/bin/php/php-8\"*/php.exe)",
+      "Bash($PHP:*)"
+    ]
+  }
+}
