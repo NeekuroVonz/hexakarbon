@@ -94,7 +94,7 @@ body:has(.hexakarbon-hero) {
 
 .hexakarbon-hero .hexakarbon-hero-image {
 	margin: 0;
-	width: 118%;
+	width: 112%;
 	max-width: none;
 	background: transparent;
 	padding: 0;
@@ -105,7 +105,7 @@ body:has(.hexakarbon-hero) {
 .hexakarbon-hero .hexakarbon-hero-image img {
 	display: block;
 	width: auto;
-	height: 94vh;
+	height: 80vh;
 	max-width: none;
 	object-fit: contain;
 	margin: 0;
@@ -262,6 +262,8 @@ body:has(.hexakarbon-hero) {
 }
 
 /* ---- Responsive ---- */
+
+/* Desktop */
 @media (min-width: 782px) {
 	.hexakarbon-hero-media-col,
 	.hexakarbon-hero-content-col {
@@ -270,28 +272,105 @@ body:has(.hexakarbon-hero) {
 	}
 }
 
+/* Tablet */
+@media (max-width: 1024px) and (min-width: 782px) {
+	.hexakarbon-hero .hexakarbon-hero-image img {
+		height: 75vh;
+	}
+
+	.hexakarbon-hero .hexakarbon-brand {
+		font-size: 2.5rem;
+	}
+
+	.hexakarbon-hero-content-col {
+		padding: 2rem 1.5rem;
+	}
+}
+
+/* Mobile — stack vertically, allow scroll */
 @media (max-width: 781px) {
+	.hexakarbon-hero {
+		height: auto !important;
+		max-height: none !important;
+		overflow: visible !important;
+	}
+
+	.admin-bar .hexakarbon-hero {
+		height: auto !important;
+		max-height: none !important;
+	}
+
 	.hexakarbon-hero .hexakarbon-hero-columns {
-		flex-direction: column;
-		min-height: auto;
+		flex-direction: column !important;
+		height: auto !important;
 	}
 
 	.hexakarbon-hero .hexakarbon-hero-columns .wp-block-column {
 		flex-basis: 100% !important;
 	}
 
+	/* Image section */
 	.hexakarbon-hero-media-col {
-		min-height: auto;
+		height: auto !important;
+		min-height: 40vh;
+		justify-content: center;
+		padding: 2rem 1rem;
+	}
+
+	.hexakarbon-hero .hexakarbon-hero-image {
+		width: 100%;
+		max-width: 100%;
 	}
 
 	.hexakarbon-hero .hexakarbon-hero-image img {
-		height: auto;
-		max-height: 50vh;
+		height: 50vh;
+		width: auto;
+		max-width: 90%;
 		object-fit: contain;
+		margin: 0 auto;
+	}
+
+	/* Content section */
+	.hexakarbon-hero-content-col {
+		height: auto !important;
+		min-height: auto;
+		padding: 2rem 1.5rem 3rem;
+	}
+
+	.hexakarbon-hero .hexakarbon-brand {
+		font-size: 2.25rem;
+	}
+
+	.hexakarbon-hero .hexakarbon-tagline {
+		font-size: 0.95rem;
+	}
+
+	.hexakarbon-email-signup {
+		max-width: 18rem;
+	}
+}
+
+/* Small phone */
+@media (max-width: 480px) {
+	.hexakarbon-hero-media-col {
+		padding: 1.5rem 0.5rem;
+	}
+
+	.hexakarbon-hero .hexakarbon-hero-image img {
+		height: 40vh;
+	}
+
+	.hexakarbon-hero .hexakarbon-brand {
+		font-size: 1.85rem;
 	}
 
 	.hexakarbon-hero-content-col {
-		min-height: auto;
-		padding: 2.5rem 1.5rem 3rem;
+		padding: 1.5rem 1.25rem 2.5rem;
+	}
+
+	/* Admin bar is shorter on mobile */
+	.admin-bar .hexakarbon-hero {
+		height: auto !important;
+		max-height: none !important;
 	}
 }
